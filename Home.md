@@ -1,0 +1,2 @@
+Everett Orthodontics :- So what happened if you have misshaped teeth. If you are unhappy with the appearance of your teeth and smile, proper orthodontics process by specialized dentists at Mukilteo Smiles in Everett can correct it. Besides orthodontics, we offer personalized treatment with ultimate care which includes preventative, restorative, Perio program, veneers, teeth whitening, Invisalign and Botox. https://www.smilesbythesound.com/
+
